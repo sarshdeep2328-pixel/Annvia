@@ -5,4 +5,4 @@ Annvia is a smart food redistribution platform connecting food donors, delivery 
 
 A platform for food redistribution and connecting food donors with NGOs.
 
-🌐 **Visit Annvia:** [Open Website](https://ai.studio/apps/aa382846-1ef0-4182-b899-df99c8859828)
+🌐 **Visit Annvia:** [Open Website](https://ais-pre-55trvomqhthjrubvj7n3xt-992128709029.asia-southeast1.run.app/)
